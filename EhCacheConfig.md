@@ -15,4 +15,4 @@ class EhCacheConfig {
         return jCacheCacheManager
     }
 }
-```kotlin
+```
